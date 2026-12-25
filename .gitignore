@@ -1,0 +1,17 @@
+# Visual Studio build and local IDE files
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.exe
+
+# Runtime output
+players.txt
